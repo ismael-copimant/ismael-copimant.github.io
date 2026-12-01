@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Jiménez Medina;Ismael;;;
+FN:Ismael Jiménez Medina
+ORG:COPIMANT
+TITLE:Ingeniero de Soluciones
+TEL;TYPE=CELL:+524626010441
+TEL;TYPE=WORK,VOICE:+524626240536
+EMAIL;TYPE=WORK:ismaelj@copimant.com
+URL:https://www.copimant.com
+ADR;TYPE=WORK:;;;Irapuato;Guanajuato;;México
+END:VCARD
