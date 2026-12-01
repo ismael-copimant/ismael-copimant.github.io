@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Vázquez Almanza;Martin;;;
+FN:Martin Vázquez Almanza
+ORG:COPIMANT
+TITLE:Ingeniero de Servicio
+TEL;TYPE=CELL:+524641402182
+TEL;TYPE=WORK,VOICE:+524626240536
+EMAIL;TYPE=WORK:martinv@copimant.com
+URL:https://www.copimant.com
+ADR;TYPE=WORK:;;;Irapuato;Guanajuato;;México
+END:VCARD
